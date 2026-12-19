@@ -28,6 +28,8 @@ jobs:
           mkdir -p _site
           unzip -o '*.zip' -d _site
           ls -la _site
+          cp -f index.html _site/
+          cp -f og.jpg _site/
       - name: Setup Pages
         uses: actions/configure-pages@v5
         with:

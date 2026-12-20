@@ -29,7 +29,7 @@ jobs:
           unzip -o '*.zip' -d _site
           ls -la _site
           cp -f index.html _site/
-          cp -f og.jpg _site/
+          cp -f og2.jpg _site/
       - name: Setup Pages
         uses: actions/configure-pages@v5
         with:
